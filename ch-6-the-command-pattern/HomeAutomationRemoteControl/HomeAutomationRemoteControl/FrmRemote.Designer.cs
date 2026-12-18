@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             grpBoxMain = new GroupBox();
+            lblDeviceRow1 = new Label();
             btnRow4On = new Button();
-            btnUndo = new Button();
             btnRow7On = new Button();
             btnRow7Off = new Button();
             btnRow6On = new Button();
@@ -44,13 +44,14 @@
             btnRow2Off = new Button();
             btnRow1On = new Button();
             btnRow1Off = new Button();
+            btnUndo = new Button();
             grpBoxMain.SuspendLayout();
             SuspendLayout();
             // 
             // grpBoxMain
             // 
+            grpBoxMain.Controls.Add(lblDeviceRow1);
             grpBoxMain.Controls.Add(btnRow4On);
-            grpBoxMain.Controls.Add(btnUndo);
             grpBoxMain.Controls.Add(btnRow7On);
             grpBoxMain.Controls.Add(btnRow7Off);
             grpBoxMain.Controls.Add(btnRow6On);
@@ -66,31 +67,31 @@
             grpBoxMain.Controls.Add(btnRow1Off);
             grpBoxMain.Location = new Point(8, -2);
             grpBoxMain.Name = "grpBoxMain";
-            grpBoxMain.Size = new Size(176, 253);
+            grpBoxMain.Size = new Size(295, 219);
             grpBoxMain.TabIndex = 0;
             grpBoxMain.TabStop = false;
             // 
+            // lblDeviceRow1
+            // 
+            lblDeviceRow1.AutoSize = true;
+            lblDeviceRow1.Location = new Point(13, 21);
+            lblDeviceRow1.Name = "lblDeviceRow1";
+            lblDeviceRow1.Size = new Size(112, 17);
+            lblDeviceRow1.TabIndex = 17;
+            lblDeviceRow1.Text = "Appliance Control";
+            // 
             // btnRow4On
             // 
-            btnRow4On.Location = new Point(11, 107);
+            btnRow4On.Location = new Point(133, 105);
             btnRow4On.Name = "btnRow4On";
             btnRow4On.Size = new Size(75, 23);
             btnRow4On.TabIndex = 16;
             btnRow4On.Text = "ON";
             btnRow4On.UseVisualStyleBackColor = true;
             // 
-            // btnUndo
-            // 
-            btnUndo.Location = new Point(50, 223);
-            btnUndo.Name = "btnUndo";
-            btnUndo.Size = new Size(75, 23);
-            btnUndo.TabIndex = 15;
-            btnUndo.Text = "Undo";
-            btnUndo.UseVisualStyleBackColor = true;
-            // 
             // btnRow7On
             // 
-            btnRow7On.Location = new Point(9, 194);
+            btnRow7On.Location = new Point(131, 192);
             btnRow7On.Name = "btnRow7On";
             btnRow7On.Size = new Size(75, 23);
             btnRow7On.TabIndex = 13;
@@ -99,7 +100,7 @@
             // 
             // btnRow7Off
             // 
-            btnRow7Off.Location = new Point(92, 194);
+            btnRow7Off.Location = new Point(214, 192);
             btnRow7Off.Name = "btnRow7Off";
             btnRow7Off.Size = new Size(75, 23);
             btnRow7Off.TabIndex = 14;
@@ -108,7 +109,7 @@
             // 
             // btnRow6On
             // 
-            btnRow6On.Location = new Point(9, 165);
+            btnRow6On.Location = new Point(131, 163);
             btnRow6On.Name = "btnRow6On";
             btnRow6On.Size = new Size(75, 23);
             btnRow6On.TabIndex = 11;
@@ -117,7 +118,7 @@
             // 
             // btnRow6Off
             // 
-            btnRow6Off.Location = new Point(92, 165);
+            btnRow6Off.Location = new Point(214, 163);
             btnRow6Off.Name = "btnRow6Off";
             btnRow6Off.Size = new Size(75, 23);
             btnRow6Off.TabIndex = 12;
@@ -126,7 +127,7 @@
             // 
             // btnRow5On
             // 
-            btnRow5On.Location = new Point(9, 136);
+            btnRow5On.Location = new Point(131, 134);
             btnRow5On.Name = "btnRow5On";
             btnRow5On.Size = new Size(75, 23);
             btnRow5On.TabIndex = 9;
@@ -135,7 +136,7 @@
             // 
             // btnRow5Off
             // 
-            btnRow5Off.Location = new Point(92, 136);
+            btnRow5Off.Location = new Point(214, 134);
             btnRow5Off.Name = "btnRow5Off";
             btnRow5Off.Size = new Size(75, 23);
             btnRow5Off.TabIndex = 10;
@@ -144,7 +145,7 @@
             // 
             // btnRow3Off
             // 
-            btnRow3Off.Location = new Point(92, 78);
+            btnRow3Off.Location = new Point(214, 76);
             btnRow3Off.Name = "btnRow3Off";
             btnRow3Off.Size = new Size(75, 23);
             btnRow3Off.TabIndex = 6;
@@ -153,7 +154,7 @@
             // 
             // btnRow4Off
             // 
-            btnRow4Off.Location = new Point(92, 107);
+            btnRow4Off.Location = new Point(214, 105);
             btnRow4Off.Name = "btnRow4Off";
             btnRow4Off.Size = new Size(75, 23);
             btnRow4Off.TabIndex = 8;
@@ -162,7 +163,7 @@
             // 
             // btnRow3On
             // 
-            btnRow3On.Location = new Point(9, 78);
+            btnRow3On.Location = new Point(131, 76);
             btnRow3On.Name = "btnRow3On";
             btnRow3On.Size = new Size(75, 23);
             btnRow3On.TabIndex = 5;
@@ -171,7 +172,7 @@
             // 
             // btnRow2On
             // 
-            btnRow2On.Location = new Point(9, 49);
+            btnRow2On.Location = new Point(131, 47);
             btnRow2On.Name = "btnRow2On";
             btnRow2On.Size = new Size(75, 23);
             btnRow2On.TabIndex = 3;
@@ -180,7 +181,7 @@
             // 
             // btnRow2Off
             // 
-            btnRow2Off.Location = new Point(92, 49);
+            btnRow2Off.Location = new Point(214, 47);
             btnRow2Off.Name = "btnRow2Off";
             btnRow2Off.Size = new Size(75, 23);
             btnRow2Off.TabIndex = 4;
@@ -189,32 +190,45 @@
             // 
             // btnRow1On
             // 
-            btnRow1On.Location = new Point(9, 20);
+            btnRow1On.Location = new Point(131, 18);
             btnRow1On.Name = "btnRow1On";
             btnRow1On.Size = new Size(75, 23);
             btnRow1On.TabIndex = 1;
             btnRow1On.Text = "ON";
             btnRow1On.UseVisualStyleBackColor = true;
+            btnRow1On.Click += btnRow1On_Click;
             // 
             // btnRow1Off
             // 
-            btnRow1Off.Location = new Point(92, 20);
+            btnRow1Off.Location = new Point(214, 18);
             btnRow1Off.Name = "btnRow1Off";
             btnRow1Off.Size = new Size(75, 23);
             btnRow1Off.TabIndex = 2;
             btnRow1Off.Text = "OFF";
             btnRow1Off.UseVisualStyleBackColor = true;
+            btnRow1Off.Click += btnRow1Off_Click;
+            // 
+            // btnUndo
+            // 
+            btnUndo.Location = new Point(93, 223);
+            btnUndo.Name = "btnUndo";
+            btnUndo.Size = new Size(75, 23);
+            btnUndo.TabIndex = 15;
+            btnUndo.Text = "Undo";
+            btnUndo.UseVisualStyleBackColor = true;
             // 
             // FrmRemote
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(194, 253);
+            ClientSize = new Size(315, 253);
             Controls.Add(grpBoxMain);
+            Controls.Add(btnUndo);
             MaximizeBox = false;
             Name = "FrmRemote";
             Text = "Home Automation";
             grpBoxMain.ResumeLayout(false);
+            grpBoxMain.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -236,5 +250,6 @@
         private Button btnRow1On;
         private Button btnRow1Off;
         private Button btnRow4On;
+        private Label lblDeviceRow1;
     }
 }
