@@ -1,4 +1,4 @@
-﻿namespace HomeAutomationRemoteControl.Devices
+﻿namespace HomeAutomation.Orchestrator.Devices
 {
     internal class SecurityControl
     {

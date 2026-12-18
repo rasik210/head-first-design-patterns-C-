@@ -1,6 +1,6 @@
-﻿namespace HomeAutomationRemoteControl.Devices
+﻿namespace HomeAutomation.Orchestrator.Devices
 {
-    internal class ApplianceControl
+    internal class Light
     {
         public void On()
         {

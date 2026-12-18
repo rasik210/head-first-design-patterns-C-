@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="HomeAutomationRemoteControl/HomeAutomationRemoteControl.csproj" />
+  <Project Path="HomeAutomation.Common/HomeAutomation.Common.csproj" Id="c4735104-c838-4705-8b55-92435297e9ea" />
+  <Project Path="HomeAutomationRemoteControl/HomeAutomation.RemoteControl.csproj" />
+  <Project Path="RemoteControlOrchestrator/HomeAutomation.Orchestrator.csproj" Id="3e72f83a-f804-44cb-802b-0ea01399b327" />
 </Solution>

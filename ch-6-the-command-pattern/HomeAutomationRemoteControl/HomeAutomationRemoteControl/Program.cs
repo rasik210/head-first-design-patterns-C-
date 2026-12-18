@@ -1,4 +1,4 @@
-namespace HomeAutomationRemoteControl.Devices
+namespace HomeAutomation.RemoteControl
 {
     internal static class Program
     {
