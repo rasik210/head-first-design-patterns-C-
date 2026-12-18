@@ -196,7 +196,7 @@
             btnRow1On.TabIndex = 1;
             btnRow1On.Text = "ON";
             btnRow1On.UseVisualStyleBackColor = true;
-            btnRow1On.Click += btnRow1On_Click;
+            btnRow1On.Click += BtnRow1On_Click;
             // 
             // btnRow1Off
             // 
@@ -206,7 +206,7 @@
             btnRow1Off.TabIndex = 2;
             btnRow1Off.Text = "OFF";
             btnRow1Off.UseVisualStyleBackColor = true;
-            btnRow1Off.Click += btnRow1Off_Click;
+            btnRow1Off.Click += BtnRow1Off_Click;
             // 
             // btnUndo
             // 
