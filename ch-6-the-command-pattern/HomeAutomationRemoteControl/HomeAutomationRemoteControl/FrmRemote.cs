@@ -11,26 +11,22 @@ namespace HomeAutomation.RemoteControl
 
         private void BtnRow1On_Click(object sender, EventArgs e)
         {
-            var deviceOrchestrator = new DeviceOrchestrator();
-            deviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.ON);
+            DeviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.ON);
         }
 
         private void BtnRow1Off_Click(object sender, EventArgs e)
         {
-            var deviceOrchestrator = new DeviceOrchestrator();
-            deviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.OFF);
+            DeviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.OFF);
         }
 
         private void BtnRow2On_Click(object sender, EventArgs e)
         {
-            var deviceOrchestrator = new DeviceOrchestrator();
-            deviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.ON);
+            DeviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.ON);
         }
 
         private void BtnRow2Off_Click(object sender, EventArgs e)
         {
-            var deviceOrchestrator = new DeviceOrchestrator();
-            deviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.OFF);
+            DeviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.OFF);
         }
     }
 }

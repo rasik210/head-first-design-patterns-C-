@@ -2,27 +2,27 @@
 {
     internal class CeilingFan
     {
-        public void High()
+        public static void High()
         {
             //hardware abstraction
         }
 
-        public void Low()
+        public static void Low()
         {
             //hardware abstraction
         }
 
-        public void Medium()
+        public static void Medium()
         {
             //hardware abstraction
         }
 
-        public void Off()
+        public static void Off()
         {
             //hardware abstraction
         }
 
-        public CeilingFanSpeed GetSpeed()
+        public static CeilingFanSpeed GetSpeed()
         {
             return CeilingFanSpeed.High;
         }
