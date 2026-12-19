@@ -4,6 +4,7 @@ namespace HomeAutomation.RemoteControl
 {
     public partial class FrmRemote : Form
     {
+        DeviceOrchestrator deviceOrchestrator = new DeviceOrchestrator();
         public FrmRemote()
         {
             InitializeComponent();
@@ -11,22 +12,32 @@ namespace HomeAutomation.RemoteControl
 
         private void BtnRow1On_Click(object sender, EventArgs e)
         {
-            DeviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.ON);
+            deviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.ON);
         }
 
         private void BtnRow1Off_Click(object sender, EventArgs e)
         {
-            DeviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.OFF);
+            deviceOrchestrator.OperateDevice(Common.DeviceType.ApplianceControl, Common.DeviceAction.OFF);
         }
 
         private void BtnRow2On_Click(object sender, EventArgs e)
         {
-            DeviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.ON);
+            deviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.ON);
         }
 
         private void BtnRow2Off_Click(object sender, EventArgs e)
         {
-            DeviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.OFF);
+            deviceOrchestrator.OperateDevice(Common.DeviceType.CeilingFan, Common.DeviceAction.OFF);
+        }
+
+        private void BtnRow3On_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.CeilingLight, Common.DeviceAction.ON);
+        }
+
+        private void BtnRow3Off_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.CeilingLight, Common.DeviceAction.OFF);
         }
     }
 }

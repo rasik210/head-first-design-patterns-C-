@@ -5,7 +5,15 @@ namespace HomeAutomation.Orchestrator
 {
     internal class DeviceCommander
     {
-        public static void SendCommand(DeviceType deviceType, DeviceAction deviceAction)
+        enum CeilingLightState
+        {
+            ON,
+            DIM,
+            OFF
+        }
+        //Default ceiling state when system starts
+        CeilingLightState ceilingLightState = CeilingLightState.OFF;
+        public void SendCommand(DeviceType deviceType, DeviceAction deviceAction)
         {
             //command translation for hetrogeneous devices
             switch (deviceType)
@@ -39,6 +47,29 @@ namespace HomeAutomation.Orchestrator
                                 CeilingFan.Off();
                                 break;
                         }
+                    }
+                    break;
+                case DeviceType.CeilingLight:
+                    /*CeilingLight does not have GetLightState()
+                    as a result, we're maintaining it in DeviceOrchestrator itself */
+                    switch (deviceAction)
+                    {
+                        case DeviceAction.ON:
+                            CeilingLight.On();
+                            ceilingLightState = CeilingLightState.ON;
+                            break;
+                        case DeviceAction.OFF:
+                            if (ceilingLightState == CeilingLightState.ON)
+                            {
+                                CeilingLight.Dim();
+                                ceilingLightState = CeilingLightState.DIM;
+                            }
+                            else
+                            {
+                                CeilingLight.Off();
+                                ceilingLightState = CeilingLightState.OFF;
+                            }
+                            break;
                     }
                     break;
             }

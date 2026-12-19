@@ -29,6 +29,7 @@ partial class FrmRemote
     private void InitializeComponent()
     {
         grpBoxMain = new GroupBox();
+        lblCeilingLight = new Label();
         lblCeilingFan = new Label();
         lblDeviceRow1 = new Label();
         btnRow4On = new Button();
@@ -51,6 +52,7 @@ partial class FrmRemote
         // 
         // grpBoxMain
         // 
+        grpBoxMain.Controls.Add(lblCeilingLight);
         grpBoxMain.Controls.Add(lblCeilingFan);
         grpBoxMain.Controls.Add(lblDeviceRow1);
         grpBoxMain.Controls.Add(btnRow4On);
@@ -72,6 +74,15 @@ partial class FrmRemote
         grpBoxMain.Size = new Size(295, 219);
         grpBoxMain.TabIndex = 0;
         grpBoxMain.TabStop = false;
+        // 
+        // lblCeilingLight
+        // 
+        lblCeilingLight.AutoSize = true;
+        lblCeilingLight.Location = new Point(13, 79);
+        lblCeilingLight.Name = "lblCeilingLight";
+        lblCeilingLight.Size = new Size(79, 17);
+        lblCeilingLight.TabIndex = 19;
+        lblCeilingLight.Text = "Ceiling Light";
         // 
         // lblCeilingFan
         // 
@@ -162,6 +173,7 @@ partial class FrmRemote
         btnRow3Off.TabIndex = 6;
         btnRow3Off.Text = "OFF";
         btnRow3Off.UseVisualStyleBackColor = true;
+        btnRow3Off.Click += BtnRow3Off_Click;
         // 
         // btnRow4Off
         // 
@@ -180,6 +192,7 @@ partial class FrmRemote
         btnRow3On.TabIndex = 5;
         btnRow3On.Text = "ON";
         btnRow3On.UseVisualStyleBackColor = true;
+        btnRow3On.Click += BtnRow3On_Click;
         // 
         // btnRow2On
         // 
@@ -265,4 +278,5 @@ partial class FrmRemote
     private Button btnRow4On;
     private Label lblDeviceRow1;
     private Label lblCeilingFan;
+    private Label lblCeilingLight;
 }

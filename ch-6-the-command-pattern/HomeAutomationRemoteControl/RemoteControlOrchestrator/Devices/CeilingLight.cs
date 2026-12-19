@@ -2,18 +2,18 @@
 {
     internal class CeilingLight
     {
-        public void On()
+        public static void On()
         {
-
+            //hardware abstraction
         }
 
-        public void Off()
+        public static void Off()
         {
-
+            //hardware abstraction
         }
-        public void Dim()
+        public static void Dim()
         {
-
+            //hardware abstraction
         }
     }
 }

@@ -4,9 +4,10 @@ namespace HomeAutomation.Orchestrator
 {
     public class DeviceOrchestrator
     {
-        public static void OperateDevice(DeviceType deviceType, DeviceAction deviceAction)
+        readonly DeviceCommander deviceCommander = new DeviceCommander();
+        public void OperateDevice(DeviceType deviceType, DeviceAction deviceAction)
         {
-            DeviceCommander.SendCommand(deviceType, deviceAction);
+            deviceCommander.SendCommand(deviceType, deviceAction);
         }
     }
 }
