@@ -1,4 +1,4 @@
-﻿namespace HomeAutomation.Orchestrator.Devices
+﻿namespace HomeAutomation.Commander.Devices
 {
     internal class Thermostat
     {

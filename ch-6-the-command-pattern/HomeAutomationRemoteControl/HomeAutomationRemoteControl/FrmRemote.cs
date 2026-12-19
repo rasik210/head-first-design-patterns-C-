@@ -4,7 +4,7 @@ namespace HomeAutomation.RemoteControl
 {
     public partial class FrmRemote : Form
     {
-        DeviceOrchestrator deviceOrchestrator = new DeviceOrchestrator();
+        readonly DeviceOrchestrator deviceOrchestrator = new();
         public FrmRemote()
         {
             InitializeComponent();

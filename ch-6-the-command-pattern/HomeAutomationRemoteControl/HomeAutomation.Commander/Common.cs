@@ -1,4 +1,4 @@
-﻿namespace HomeAutomation.Orchestrator
+﻿namespace HomeAutomation.Commander
 {
     internal enum CeilingFanSpeed
     {

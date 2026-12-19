@@ -1,9 +1,9 @@
-﻿using HomeAutomation.Common;
-using HomeAutomation.Orchestrator.Devices;
+﻿using HomeAutomation.Commander.Devices;
+using HomeAutomation.Common;
 
-namespace HomeAutomation.Orchestrator
+namespace HomeAutomation.Commander
 {
-    internal class DeviceCommander
+    public class DeviceCommander
     {
         enum CeilingLightState
         {

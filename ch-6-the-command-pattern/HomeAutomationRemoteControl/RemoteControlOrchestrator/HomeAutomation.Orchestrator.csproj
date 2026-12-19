@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\HomeAutomation.Commander\HomeAutomation.Commander.csproj" />
     <ProjectReference Include="..\HomeAutomation.Common\HomeAutomation.Common.csproj" />
   </ItemGroup>
 
