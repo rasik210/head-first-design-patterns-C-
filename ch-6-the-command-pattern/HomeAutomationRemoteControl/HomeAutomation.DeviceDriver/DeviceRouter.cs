@@ -12,7 +12,7 @@ namespace HomeAutomation.DeviceDriver
         readonly GarageDoorCommand garageDoorCommand = new ();
         readonly GardenLightCommand gardenLightCommand = new ();
         readonly HotTubCommand hotTubCommand = new ();
-        public void Execute(DeviceType deviceType, DeviceAction deviceAction)
+        public void RouteDeviceCommand(DeviceType deviceType, DeviceAction deviceAction)
         {
             switch (deviceType)
             {

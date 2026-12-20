@@ -8,7 +8,7 @@ namespace HomeAutomation.Orchestrator
         readonly DeviceRouter deviceRouter = new();
         public void OperateDevice(DeviceType deviceType, DeviceAction deviceAction)
         {
-            deviceRouter.Execute(deviceType, deviceAction);
+            deviceRouter.RouteDeviceCommand(deviceType, deviceAction);
         }
     }
 }
