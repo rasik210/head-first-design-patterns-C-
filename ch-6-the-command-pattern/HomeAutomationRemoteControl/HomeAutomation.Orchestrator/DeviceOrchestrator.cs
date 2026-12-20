@@ -5,10 +5,10 @@ namespace HomeAutomation.Orchestrator
 {
     public class DeviceOrchestrator
     {
-        readonly DeviceRouter deviceCommander = new();
+        readonly DeviceRouter deviceRouter = new();
         public void OperateDevice(DeviceType deviceType, DeviceAction deviceAction)
         {
-            deviceCommander.Execute(deviceType, deviceAction);
+            deviceRouter.Execute(deviceType, deviceAction);
         }
     }
 }
