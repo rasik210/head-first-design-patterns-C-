@@ -29,6 +29,7 @@ partial class FrmRemote
     private void InitializeComponent()
     {
         grpBoxMain = new GroupBox();
+        lblHotTub = new Label();
         lblGardenLight = new Label();
         lblGarageDoor = new Label();
         lblFaucetControl = new Label();
@@ -50,7 +51,6 @@ partial class FrmRemote
         btnRow1On = new Button();
         btnRow1Off = new Button();
         btnUndo = new Button();
-        lblHotTub = new Label();
         grpBoxMain.SuspendLayout();
         SuspendLayout();
         // 
@@ -82,6 +82,15 @@ partial class FrmRemote
         grpBoxMain.Size = new Size(295, 219);
         grpBoxMain.TabIndex = 0;
         grpBoxMain.TabStop = false;
+        // 
+        // lblHotTub
+        // 
+        lblHotTub.AutoSize = true;
+        lblHotTub.Location = new Point(13, 195);
+        lblHotTub.Name = "lblHotTub";
+        lblHotTub.Size = new Size(55, 17);
+        lblHotTub.TabIndex = 23;
+        lblHotTub.Text = "Hot Tub";
         // 
         // lblGardenLight
         // 
@@ -285,15 +294,7 @@ partial class FrmRemote
         btnUndo.TabIndex = 15;
         btnUndo.Text = "Undo";
         btnUndo.UseVisualStyleBackColor = true;
-        // 
-        // lblHotTub
-        // 
-        lblHotTub.AutoSize = true;
-        lblHotTub.Location = new Point(13, 195);
-        lblHotTub.Name = "lblHotTub";
-        lblHotTub.Size = new Size(55, 17);
-        lblHotTub.TabIndex = 23;
-        lblHotTub.Text = "Hot Tub";
+        btnUndo.Click += BtnUndo_Click;
         // 
         // FrmRemote
         // 

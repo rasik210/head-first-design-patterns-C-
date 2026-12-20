@@ -79,5 +79,10 @@ namespace HomeAutomation.RemoteControl
         {
             deviceOrchestrator.OperateDevice(Common.DeviceType.HotTub, Common.DeviceAction.OFF);
         }
+
+        private void BtnUndo_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.UndoLastOperation();
+        }
     }
 }

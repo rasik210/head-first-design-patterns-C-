@@ -10,5 +10,10 @@ namespace HomeAutomation.Orchestrator
         {
             deviceRouter.RouteDeviceCommand(deviceType, deviceAction);
         }
+
+        public void UndoLastOperation()
+        {
+            deviceRouter.UndoLastCommand();
+        }
     }
 }
