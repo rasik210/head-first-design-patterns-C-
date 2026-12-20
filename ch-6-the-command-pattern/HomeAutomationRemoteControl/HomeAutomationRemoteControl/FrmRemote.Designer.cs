@@ -29,6 +29,8 @@ partial class FrmRemote
     private void InitializeComponent()
     {
         grpBoxMain = new GroupBox();
+        lblGardenLight = new Label();
+        lblGarageDoor = new Label();
         lblFaucetControl = new Label();
         lblCeilingLight = new Label();
         lblCeilingFan = new Label();
@@ -48,12 +50,12 @@ partial class FrmRemote
         btnRow1On = new Button();
         btnRow1Off = new Button();
         btnUndo = new Button();
-        lblGarageDoor = new Label();
         grpBoxMain.SuspendLayout();
         SuspendLayout();
         // 
         // grpBoxMain
         // 
+        grpBoxMain.Controls.Add(lblGardenLight);
         grpBoxMain.Controls.Add(lblGarageDoor);
         grpBoxMain.Controls.Add(lblFaucetControl);
         grpBoxMain.Controls.Add(lblCeilingLight);
@@ -78,6 +80,24 @@ partial class FrmRemote
         grpBoxMain.Size = new Size(295, 219);
         grpBoxMain.TabIndex = 0;
         grpBoxMain.TabStop = false;
+        // 
+        // lblGardenLight
+        // 
+        lblGardenLight.AutoSize = true;
+        lblGardenLight.Location = new Point(13, 166);
+        lblGardenLight.Name = "lblGardenLight";
+        lblGardenLight.Size = new Size(83, 17);
+        lblGardenLight.TabIndex = 22;
+        lblGardenLight.Text = "Garden Light";
+        // 
+        // lblGarageDoor
+        // 
+        lblGarageDoor.AutoSize = true;
+        lblGarageDoor.Location = new Point(13, 137);
+        lblGarageDoor.Name = "lblGarageDoor";
+        lblGarageDoor.Size = new Size(85, 17);
+        lblGarageDoor.TabIndex = 21;
+        lblGarageDoor.Text = "Garage Door";
         // 
         // lblFaucetControl
         // 
@@ -151,6 +171,7 @@ partial class FrmRemote
         btnRow6On.TabIndex = 11;
         btnRow6On.Text = "ON";
         btnRow6On.UseVisualStyleBackColor = true;
+        btnRow6On.Click += BtnRow6On_Click;
         // 
         // btnRow6Off
         // 
@@ -160,6 +181,7 @@ partial class FrmRemote
         btnRow6Off.TabIndex = 12;
         btnRow6Off.Text = "OFF";
         btnRow6Off.UseVisualStyleBackColor = true;
+        btnRow6Off.Click += BtnRow6Off_Click;
         // 
         // btnRow5On
         // 
@@ -260,15 +282,6 @@ partial class FrmRemote
         btnUndo.Text = "Undo";
         btnUndo.UseVisualStyleBackColor = true;
         // 
-        // lblGarageDoor
-        // 
-        lblGarageDoor.AutoSize = true;
-        lblGarageDoor.Location = new Point(13, 137);
-        lblGarageDoor.Name = "lblGarageDoor";
-        lblGarageDoor.Size = new Size(85, 17);
-        lblGarageDoor.TabIndex = 21;
-        lblGarageDoor.Text = "Garage Door";
-        // 
         // FrmRemote
         // 
         AutoScaleDimensions = new SizeF(7F, 17F);
@@ -307,4 +320,5 @@ partial class FrmRemote
     private Label lblCeilingLight;
     private Label lblFaucetControl;
     private Label lblGarageDoor;
+    private Label lblGardenLight;
 }

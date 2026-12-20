@@ -1,0 +1,44 @@
+﻿using HomeAutomation.Common;
+
+namespace HomeAutomation.DeviceDriver.Commands
+{
+    internal class GardenLightCommand
+    {
+        #region inner classes
+        internal class GardenLight
+        {
+            public static void SetDuskTime()
+            {
+                // real hardware command abstraction
+            }
+
+            public static void SetDawnTime()
+            {
+                // real hardware command abstraction
+            }
+
+            public static void ManualOn()
+            {
+                // real hardware command abstraction
+            }
+
+            public static void ManualOff()
+            {
+                // real hardware command abstraction
+            }
+        }
+        #endregion
+
+        public void SendCommand(DeviceAction deviceAction)
+        {
+            if (deviceAction == DeviceAction.ON)
+            {
+                GardenLight.ManualOn();
+            }
+            else
+            {
+                GardenLight.ManualOff();
+            }
+        }
+    }
+}
