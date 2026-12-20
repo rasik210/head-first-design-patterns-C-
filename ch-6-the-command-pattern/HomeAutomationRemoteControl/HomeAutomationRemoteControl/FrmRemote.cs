@@ -39,5 +39,15 @@ namespace HomeAutomation.RemoteControl
         {
             deviceOrchestrator.OperateDevice(Common.DeviceType.CeilingLight, Common.DeviceAction.OFF);
         }
+
+        private void BtnRow4On_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.FaucetControl, Common.DeviceAction.ON);
+        }
+
+        private void BtnRow4Off_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.FaucetControl, Common.DeviceAction.OFF);
+        }
     }
 }

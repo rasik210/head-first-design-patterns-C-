@@ -1,15 +1,15 @@
 ﻿namespace HomeAutomation.Commander.Devices
 {
-    internal class FaucetControl
+    public class FaucetControl
     {
-        public void OpenValve()
+        public static void OpenValve()
         {
-
+            //hardware abstraction
         }
 
-        public void CloseValve()
+        public static void CloseValve()
         {
-
+            //hardware abstraction
         }
     }
 }

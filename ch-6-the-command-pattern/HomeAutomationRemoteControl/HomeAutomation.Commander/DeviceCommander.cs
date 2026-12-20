@@ -72,6 +72,16 @@ namespace HomeAutomation.Commander
                             break;
                     }
                     break;
+                case DeviceType.FaucetControl:
+                    if (deviceAction == DeviceAction.ON)
+                    {
+                        FaucetControl.OpenValve(); 
+                    }
+                    else
+                    {
+                        FaucetControl.CloseValve();
+                    }
+                    break;
             }
         }
     }

@@ -47,11 +47,13 @@ partial class FrmRemote
         btnRow1On = new Button();
         btnRow1Off = new Button();
         btnUndo = new Button();
+        lblFaucetControl = new Label();
         grpBoxMain.SuspendLayout();
         SuspendLayout();
         // 
         // grpBoxMain
         // 
+        grpBoxMain.Controls.Add(lblFaucetControl);
         grpBoxMain.Controls.Add(lblCeilingLight);
         grpBoxMain.Controls.Add(lblCeilingFan);
         grpBoxMain.Controls.Add(lblDeviceRow1);
@@ -110,6 +112,7 @@ partial class FrmRemote
         btnRow4On.TabIndex = 16;
         btnRow4On.Text = "ON";
         btnRow4On.UseVisualStyleBackColor = true;
+        btnRow4On.Click += BtnRow4On_Click;
         // 
         // btnRow7On
         // 
@@ -183,6 +186,7 @@ partial class FrmRemote
         btnRow4Off.TabIndex = 8;
         btnRow4Off.Text = "OFF";
         btnRow4Off.UseVisualStyleBackColor = true;
+        btnRow4Off.Click += BtnRow4Off_Click;
         // 
         // btnRow3On
         // 
@@ -243,6 +247,15 @@ partial class FrmRemote
         btnUndo.Text = "Undo";
         btnUndo.UseVisualStyleBackColor = true;
         // 
+        // lblFaucetControl
+        // 
+        lblFaucetControl.AutoSize = true;
+        lblFaucetControl.Location = new Point(13, 108);
+        lblFaucetControl.Name = "lblFaucetControl";
+        lblFaucetControl.Size = new Size(92, 17);
+        lblFaucetControl.TabIndex = 20;
+        lblFaucetControl.Text = "Faucet Control";
+        // 
         // FrmRemote
         // 
         AutoScaleDimensions = new SizeF(7F, 17F);
@@ -279,4 +292,5 @@ partial class FrmRemote
     private Label lblDeviceRow1;
     private Label lblCeilingFan;
     private Label lblCeilingLight;
+    private Label lblFaucetControl;
 }
