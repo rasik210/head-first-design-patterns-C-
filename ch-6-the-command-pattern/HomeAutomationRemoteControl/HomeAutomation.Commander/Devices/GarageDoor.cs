@@ -2,27 +2,27 @@
 {
     internal class GarageDoor
     {
-        public void Up()
+        public static void Up()
         {
-
+            //real hardware abstraction
         }
 
-        public void Down()
+        public static void Down()
         {
-
+            //real hardware abstraction
         }
 
-        public void Stop()
+        public static void Stop()
         {
-
+            //real hardware abstraction
         }
 
-        public void LightOn()
+        public static void LightOn()
         {
-
+            //real hardware abstraction
         }
 
-        public void LightOff()
+        public static void LightOff()
         {
 
         }

@@ -82,6 +82,26 @@ namespace HomeAutomation.Commander
                         FaucetControl.CloseValve();
                     }
                     break;
+                case DeviceType.GarageDoor:
+                    if (deviceAction == DeviceAction.ON)
+                    {
+                        for (int i = 0; i < 3; i++)
+                        {
+                            GarageDoor.Up();
+                        }
+                        GarageDoor.Stop();
+                        GarageDoor.LightOn();
+                    }
+                    else
+                    {
+                        GarageDoor.LightOff();
+                        for (int i = 0; i < 3; i++)
+                        {
+                            GarageDoor.Down();
+                        }
+                        GarageDoor.Stop();
+                    }
+                    break;
             }
         }
     }

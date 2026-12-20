@@ -49,5 +49,15 @@ namespace HomeAutomation.RemoteControl
         {
             deviceOrchestrator.OperateDevice(Common.DeviceType.FaucetControl, Common.DeviceAction.OFF);
         }
+
+        private void BtnRow5On_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.GarageDoor, Common.DeviceAction.ON);
+        }
+
+        private void BtnRow5Off_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.GarageDoor, Common.DeviceAction.OFF);
+        }
     }
 }
