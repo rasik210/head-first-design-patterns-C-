@@ -10,7 +10,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\HomeAutomation.Common\HomeAutomation.Common.csproj" />
-    <ProjectReference Include="..\RemoteControlOrchestrator\HomeAutomation.Orchestrator.csproj" />
+    <ProjectReference Include="..\HomeAutomation.Orchestrator\HomeAutomation.Orchestrator.csproj" />
   </ItemGroup>
 
 </Project>

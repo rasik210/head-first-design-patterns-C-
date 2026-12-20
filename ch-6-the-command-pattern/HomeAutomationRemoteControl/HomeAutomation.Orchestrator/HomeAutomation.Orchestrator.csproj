@@ -7,8 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\HomeAutomation.Commander\HomeAutomation.DeviceDriver.csproj" />
     <ProjectReference Include="..\HomeAutomation.Common\HomeAutomation.Common.csproj" />
+    <ProjectReference Include="..\HomeAutomation.DeviceDriver\HomeAutomation.DeviceDriver.csproj" />
   </ItemGroup>
 
 </Project>
