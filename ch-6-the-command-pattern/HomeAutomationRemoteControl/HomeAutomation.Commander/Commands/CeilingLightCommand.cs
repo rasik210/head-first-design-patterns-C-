@@ -1,5 +1,4 @@
-﻿using HomeAutomation.DeviceDriver.Devices;
-using HomeAutomation.Common;
+﻿using HomeAutomation.Common;
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
@@ -11,6 +10,25 @@ namespace HomeAutomation.DeviceDriver.Commands
             DIM,
             OFF
         }
+
+        #region inner classes
+        class CeilingLight
+        {
+            public static void On()
+            {
+                //hardware abstraction
+            }
+
+            public static void Off()
+            {
+                //hardware abstraction
+            }
+            public static void Dim()
+            {
+                //hardware abstraction
+            }
+        }
+        #endregion
         //Default ceiling state when system starts
         CeilingLightState ceilingLightState = CeilingLightState.OFF;
         public void SendCommand(DeviceAction deviceAction)

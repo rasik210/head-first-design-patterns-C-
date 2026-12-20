@@ -1,10 +1,39 @@
-﻿using HomeAutomation.DeviceDriver.Devices;
-using HomeAutomation.Common;
+﻿using HomeAutomation.Common;
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
     internal class CeilingFanCommand
     {
+        #region inner classes
+        class CeilingFan
+        {
+            public static void High()
+            {
+                //hardware abstraction
+            }
+
+            public static void Low()
+            {
+                //hardware abstraction
+            }
+
+            public static void Medium()
+            {
+                //hardware abstraction
+            }
+
+            public static void Off()
+            {
+                //hardware abstraction
+            }
+
+            public static CeilingFanSpeed GetSpeed()
+            {
+                return CeilingFanSpeed.High;
+            }
+        }
+        #endregion
+
         public static void SendCommand(DeviceAction deviceAction)
         {
             if (deviceAction == DeviceAction.ON)
