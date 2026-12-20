@@ -50,11 +50,13 @@ partial class FrmRemote
         btnRow1On = new Button();
         btnRow1Off = new Button();
         btnUndo = new Button();
+        lblHotTub = new Label();
         grpBoxMain.SuspendLayout();
         SuspendLayout();
         // 
         // grpBoxMain
         // 
+        grpBoxMain.Controls.Add(lblHotTub);
         grpBoxMain.Controls.Add(lblGardenLight);
         grpBoxMain.Controls.Add(lblGarageDoor);
         grpBoxMain.Controls.Add(lblFaucetControl);
@@ -153,6 +155,7 @@ partial class FrmRemote
         btnRow7On.TabIndex = 13;
         btnRow7On.Text = "ON";
         btnRow7On.UseVisualStyleBackColor = true;
+        btnRow7On.Click += BtnRow7On_Click;
         // 
         // btnRow7Off
         // 
@@ -162,6 +165,7 @@ partial class FrmRemote
         btnRow7Off.TabIndex = 14;
         btnRow7Off.Text = "OFF";
         btnRow7Off.UseVisualStyleBackColor = true;
+        btnRow7Off.Click += BtnRow7Off_Click;
         // 
         // btnRow6On
         // 
@@ -282,6 +286,15 @@ partial class FrmRemote
         btnUndo.Text = "Undo";
         btnUndo.UseVisualStyleBackColor = true;
         // 
+        // lblHotTub
+        // 
+        lblHotTub.AutoSize = true;
+        lblHotTub.Location = new Point(13, 195);
+        lblHotTub.Name = "lblHotTub";
+        lblHotTub.Size = new Size(55, 17);
+        lblHotTub.TabIndex = 23;
+        lblHotTub.Text = "Hot Tub";
+        // 
         // FrmRemote
         // 
         AutoScaleDimensions = new SizeF(7F, 17F);
@@ -321,4 +334,5 @@ partial class FrmRemote
     private Label lblFaucetControl;
     private Label lblGarageDoor;
     private Label lblGardenLight;
+    private Label lblHotTub;
 }

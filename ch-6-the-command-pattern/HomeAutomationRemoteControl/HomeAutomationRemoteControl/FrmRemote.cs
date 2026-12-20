@@ -69,5 +69,15 @@ namespace HomeAutomation.RemoteControl
         {
             deviceOrchestrator.OperateDevice(Common.DeviceType.GardenLight, Common.DeviceAction.OFF);
         }
+
+        private void BtnRow7On_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.HotTub, Common.DeviceAction.ON);
+        }
+
+        private void BtnRow7Off_Click(object sender, EventArgs e)
+        {
+            deviceOrchestrator.OperateDevice(Common.DeviceType.HotTub, Common.DeviceAction.OFF);
+        }
     }
 }

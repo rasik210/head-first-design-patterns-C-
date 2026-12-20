@@ -11,6 +11,7 @@ namespace HomeAutomation.DeviceDriver
         readonly FaucetControlCommand faucetControlCommand = new ();
         readonly GarageDoorCommand garageDoorCommand = new ();
         readonly GardenLightCommand gardenLightCommand = new ();
+        readonly HotTubCommand hotTubCommand = new ();
         public void Execute(DeviceType deviceType, DeviceAction deviceAction)
         {
             switch (deviceType)
@@ -32,6 +33,9 @@ namespace HomeAutomation.DeviceDriver
                     break;
                 case DeviceType.GardenLight:
                     gardenLightCommand.SendCommand(deviceAction);
+                    break;
+                case DeviceType.HotTub:
+                    hotTubCommand.SendCommand(deviceAction);
                     break;
             }
         }
