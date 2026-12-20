@@ -9,22 +9,22 @@ namespace HomeAutomation.DeviceDriver.Commands
         {
             public static void High()
             {
-                //hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void Low()
             {
-                //hardware abstraction
+                // real hardware abstraction
             }
 
             public static void Medium()
             {
-                //hardware abstraction
+                // real hardware abstraction
             }
 
             public static void Off()
             {
-                //hardware abstraction
+                //real hardware abstraction
             }
 
             public static CeilingFanSpeed GetSpeed()
@@ -34,7 +34,7 @@ namespace HomeAutomation.DeviceDriver.Commands
         }
         #endregion
 
-        public static void SendCommand(DeviceAction deviceAction)
+        public void SendCommand(DeviceAction deviceAction)
         {
             if (deviceAction == DeviceAction.ON)
             {

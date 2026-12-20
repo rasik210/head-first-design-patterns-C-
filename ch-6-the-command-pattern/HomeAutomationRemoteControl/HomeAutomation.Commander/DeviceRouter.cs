@@ -5,26 +5,29 @@ namespace HomeAutomation.DeviceDriver
 {
     public class DeviceRouter
     {
+        readonly ApplianceControlCommand applianceControlCommand = new ();
+        readonly CeilingFanCommand ceilingFanCommand = new ();
         readonly CeilingLightCommand ceilingLightCommand = new ();
+        readonly FaucetControlCommand faucetControlCommand = new ();
+        readonly GarageDoorCommand garageDoorCommand = new ();
         public void Execute(DeviceType deviceType, DeviceAction deviceAction)
         {
-            //command translation for heterogeneous devices
             switch (deviceType)
             {
                 case DeviceType.ApplianceControl:
-                    ApplianceControlCommand.SendCommand(deviceAction);
+                    applianceControlCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.CeilingFan:
-                    CeilingFanCommand.SendCommand(deviceAction);
+                    ceilingFanCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.CeilingLight:
                     ceilingLightCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.FaucetControl:
-                    FaucetControlCommand.SendCommand(deviceAction);
+                    faucetControlCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.GarageDoor:
-                    GarageDoorCommand.SendCommand(deviceAction);
+                    garageDoorCommand.SendCommand(deviceAction);
                     break;
             }
         }

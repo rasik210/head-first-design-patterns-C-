@@ -9,22 +9,22 @@ namespace HomeAutomation.DeviceDriver.Commands
         {
             public static void Up()
             {
-                //real hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void Down()
             {
-                //real hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void Stop()
             {
-                //real hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void LightOn()
             {
-                //real hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void LightOff()
@@ -34,7 +34,7 @@ namespace HomeAutomation.DeviceDriver.Commands
         }
         #endregion
 
-        public static void SendCommand(DeviceAction deviceAction)
+        public void SendCommand(DeviceAction deviceAction)
         {
             if (deviceAction == DeviceAction.ON)
             {

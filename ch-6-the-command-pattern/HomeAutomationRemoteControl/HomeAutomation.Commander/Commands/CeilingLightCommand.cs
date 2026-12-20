@@ -16,16 +16,16 @@ namespace HomeAutomation.DeviceDriver.Commands
         {
             public static void On()
             {
-                //hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void Off()
             {
-                //hardware abstraction
+                // real hardware command abstraction
             }
             public static void Dim()
             {
-                //hardware abstraction
+                // real hardware command abstraction
             }
         }
         #endregion

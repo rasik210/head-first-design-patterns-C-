@@ -9,16 +9,16 @@ namespace HomeAutomation.DeviceDriver.Commands
         {
             public static void OpenValve()
             {
-                //real hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void CloseValve()
             {
-                //real hardware abstraction
+                // real hardware command abstraction
             }
         }
         #endregion
-        public static void SendCommand(DeviceAction deviceAction)
+        public void SendCommand(DeviceAction deviceAction)
         {
             if (deviceAction == DeviceAction.ON)
                 FaucetControl.OpenValve();

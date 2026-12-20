@@ -9,17 +9,17 @@ namespace HomeAutomation.DeviceDriver.Commands
         {
             public static void On()
             {
-                //hardware abstraction
+                // real hardware command abstraction
             }
 
             public static void Off()
             {
-                //hardware abstraction
+                // real hardware command abstraction
             }
         }
         #endregion
 
-        public static void SendCommand(DeviceAction deviceAction)
+        public void SendCommand(DeviceAction deviceAction)
         {
             if (deviceAction == DeviceAction.ON)
                 ApplianceControl.On();
