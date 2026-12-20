@@ -8,7 +8,7 @@ namespace HomeAutomation.Orchestrator
         readonly DeviceCommander deviceCommander = new();
         public void OperateDevice(DeviceType deviceType, DeviceAction deviceAction)
         {
-            deviceCommander.SendCommand(deviceType, deviceAction);
+            deviceCommander.Execute(deviceType, deviceAction);
         }
     }
 }

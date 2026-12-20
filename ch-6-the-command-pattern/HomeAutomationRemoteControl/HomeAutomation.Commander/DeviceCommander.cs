@@ -1,106 +1,30 @@
-﻿using HomeAutomation.Commander.Devices;
+﻿using HomeAutomation.Commander.Commands;
 using HomeAutomation.Common;
 
 namespace HomeAutomation.Commander
 {
     public class DeviceCommander
     {
-        enum CeilingLightState
+        readonly CeilingLightCommand ceilingLightCommand = new ();
+        public void Execute(DeviceType deviceType, DeviceAction deviceAction)
         {
-            ON,
-            DIM,
-            OFF
-        }
-        //Default ceiling state when system starts
-        CeilingLightState ceilingLightState = CeilingLightState.OFF;
-        public void SendCommand(DeviceType deviceType, DeviceAction deviceAction)
-        {
-            //command translation for hetrogeneous devices
+            //command translation for heterogeneous devices
             switch (deviceType)
             {
                 case DeviceType.ApplianceControl:
-                    if (deviceAction == DeviceAction.ON)
-                    {
-                        ApplianceControl.On();
-                    }
-                    else
-                    {
-                        ApplianceControl.Off();
-                    }
+                    ApplianceControlCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.CeilingFan:
-                    if (deviceAction == DeviceAction.ON)
-                    {
-                        CeilingFan.High();
-                    }
-                    else
-                    {
-                        switch (CeilingFan.GetSpeed())
-                        {
-                            case CeilingFanSpeed.High:
-                                CeilingFan.Medium();
-                                break;
-                            case CeilingFanSpeed.Medium:
-                                CeilingFan.Low();
-                                break;
-                            case CeilingFanSpeed.Low:
-                                CeilingFan.Off();
-                                break;
-                        }
-                    }
+                    CeilingFanCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.CeilingLight:
-                    /*CeilingLight does not have GetLightState()
-                    as a result, we're maintaining it in DeviceOrchestrator itself */
-                    switch (deviceAction)
-                    {
-                        case DeviceAction.ON:
-                            CeilingLight.On();
-                            ceilingLightState = CeilingLightState.ON;
-                            break;
-                        case DeviceAction.OFF:
-                            if (ceilingLightState == CeilingLightState.ON)
-                            {
-                                CeilingLight.Dim();
-                                ceilingLightState = CeilingLightState.DIM;
-                            }
-                            else
-                            {
-                                CeilingLight.Off();
-                                ceilingLightState = CeilingLightState.OFF;
-                            }
-                            break;
-                    }
+                    ceilingLightCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.FaucetControl:
-                    if (deviceAction == DeviceAction.ON)
-                    {
-                        FaucetControl.OpenValve(); 
-                    }
-                    else
-                    {
-                        FaucetControl.CloseValve();
-                    }
+                    FaucetControlCommand.SendCommand(deviceAction);
                     break;
                 case DeviceType.GarageDoor:
-                    if (deviceAction == DeviceAction.ON)
-                    {
-                        for (int i = 0; i < 3; i++)
-                        {
-                            GarageDoor.Up();
-                        }
-                        GarageDoor.Stop();
-                        GarageDoor.LightOn();
-                    }
-                    else
-                    {
-                        GarageDoor.LightOff();
-                        for (int i = 0; i < 3; i++)
-                        {
-                            GarageDoor.Down();
-                        }
-                        GarageDoor.Stop();
-                    }
+                    GarageDoorCommand.SendCommand(deviceAction);
                     break;
             }
         }

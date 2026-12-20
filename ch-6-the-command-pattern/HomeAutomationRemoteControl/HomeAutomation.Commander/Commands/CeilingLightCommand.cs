@@ -1,0 +1,41 @@
+﻿using HomeAutomation.Commander.Devices;
+using HomeAutomation.Common;
+
+namespace HomeAutomation.Commander.Commands
+{
+    internal class CeilingLightCommand
+    {
+        enum CeilingLightState
+        {
+            ON,
+            DIM,
+            OFF
+        }
+        //Default ceiling state when system starts
+        CeilingLightState ceilingLightState = CeilingLightState.OFF;
+        public void SendCommand(DeviceAction deviceAction)
+        {
+            /*CeilingLight does not have GetLightState()
+                    as a result, we're maintaining it in DeviceOrchestrator itself */
+            switch (deviceAction)
+            {
+                case DeviceAction.ON:
+                    CeilingLight.On();
+                    ceilingLightState = CeilingLightState.ON;
+                    break;
+                case DeviceAction.OFF:
+                    if (ceilingLightState == CeilingLightState.ON)
+                    {
+                        CeilingLight.Dim();
+                        ceilingLightState = CeilingLightState.DIM;
+                    }
+                    else
+                    {
+                        CeilingLight.Off();
+                        ceilingLightState = CeilingLightState.OFF;
+                    }
+                    break;
+            }
+        }
+    }
+}
