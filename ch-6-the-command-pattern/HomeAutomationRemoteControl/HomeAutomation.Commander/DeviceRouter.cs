@@ -1,9 +1,9 @@
-﻿using HomeAutomation.Commander.Commands;
+﻿using HomeAutomation.DeviceDriver.Commands;
 using HomeAutomation.Common;
 
-namespace HomeAutomation.Commander
+namespace HomeAutomation.DeviceDriver
 {
-    public class DeviceCommander
+    public class DeviceRouter
     {
         readonly CeilingLightCommand ceilingLightCommand = new ();
         public void Execute(DeviceType deviceType, DeviceAction deviceAction)

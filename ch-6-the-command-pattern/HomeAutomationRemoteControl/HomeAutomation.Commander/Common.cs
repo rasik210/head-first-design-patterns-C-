@@ -1,4 +1,4 @@
-﻿namespace HomeAutomation.Commander
+﻿namespace HomeAutomation.DeviceDriver
 {
     internal enum CeilingFanSpeed
     {

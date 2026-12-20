@@ -1,7 +1,7 @@
-﻿using HomeAutomation.Commander.Devices;
+﻿using HomeAutomation.DeviceDriver.Devices;
 using HomeAutomation.Common;
 
-namespace HomeAutomation.Commander.Commands
+namespace HomeAutomation.DeviceDriver.Commands
 {
     internal class CeilingFanCommand
     {

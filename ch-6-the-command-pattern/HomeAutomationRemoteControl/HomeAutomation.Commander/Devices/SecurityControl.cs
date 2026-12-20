@@ -1,4 +1,4 @@
-﻿namespace HomeAutomation.Commander.Devices
+﻿namespace HomeAutomation.DeviceDriver.Devices
 {
     internal class SecurityControl
     {

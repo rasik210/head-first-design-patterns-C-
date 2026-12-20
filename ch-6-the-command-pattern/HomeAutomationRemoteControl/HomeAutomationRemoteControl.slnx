@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="HomeAutomation.Commander/HomeAutomation.Commander.csproj" Id="14842f9a-951a-4226-90a4-c2f0563bc582" />
+  <Project Path="HomeAutomation.Commander/HomeAutomation.DeviceDriver.csproj" Id="14842f9a-951a-4226-90a4-c2f0563bc582" />
   <Project Path="HomeAutomation.Common/HomeAutomation.Common.csproj" Id="c4735104-c838-4705-8b55-92435297e9ea" />
   <Project Path="HomeAutomationRemoteControl/HomeAutomation.RemoteControl.csproj" />
   <Project Path="RemoteControlOrchestrator/HomeAutomation.Orchestrator.csproj" Id="3e72f83a-f804-44cb-802b-0ea01399b327" />
