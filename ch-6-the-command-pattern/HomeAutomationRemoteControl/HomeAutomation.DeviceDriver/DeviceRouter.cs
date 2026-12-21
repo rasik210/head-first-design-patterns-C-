@@ -9,6 +9,7 @@ namespace HomeAutomation.DeviceDriver
         #region member variables
 
         #region immutable members
+        // TODO: Move command instantiation to a factory or a dependency injection (DI) container.
         readonly ICommand applianceControlCommand = new ApplianceControlCommand();
         readonly ICommand ceilingFanCommand = new CeilingFanCommand();
         readonly ICommand ceilingLightCommand = new CeilingLightCommand();
