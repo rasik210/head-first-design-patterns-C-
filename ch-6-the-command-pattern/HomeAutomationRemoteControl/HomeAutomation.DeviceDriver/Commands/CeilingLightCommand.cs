@@ -12,6 +12,7 @@ namespace HomeAutomation.DeviceDriver.Commands
         }
 
         #region inner classes
+        //Command pattern: Receiver class for the ceiling light device.
         class CeilingLight
         {
             public static void On()

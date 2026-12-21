@@ -5,6 +5,7 @@ namespace HomeAutomation.DeviceDriver.Commands
     internal class GardenLightCommand
     {
         #region inner classes
+        //Command pattern: Receiver class for the garden light device.
         internal class GardenLight
         {
             public static void SetDuskTime()

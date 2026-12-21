@@ -5,6 +5,7 @@ namespace HomeAutomation.DeviceDriver.Commands
     internal class FaucetControlCommand
     {
         #region inner clases
+        //Command pattern: Receiver class for the faucet control device.
         class FaucetControl
         {
             public static void OpenValve()

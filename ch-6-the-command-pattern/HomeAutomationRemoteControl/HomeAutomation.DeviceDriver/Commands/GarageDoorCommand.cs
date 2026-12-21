@@ -5,6 +5,7 @@ namespace HomeAutomation.DeviceDriver.Commands
     internal class GarageDoorCommand
     {
         #region inner classes
+        //Command pattern: Receiver class for the garage door device.
         class GarageDoor
         {
             public static void Up()

@@ -5,6 +5,7 @@ namespace HomeAutomation.DeviceDriver.Commands
     internal class ApplianceControlCommand
     {
         #region inner classes
+        //Command pattern: Receiver class for the appliance control device.
         class ApplianceControl
         {
             public static void On()

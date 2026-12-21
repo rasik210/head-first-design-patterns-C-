@@ -5,6 +5,7 @@ namespace HomeAutomation.DeviceDriver.Commands
     internal class HotTubCommand
     {
         #region inner classes
+        //Command pattern: Receiver class for the hot tub device.
         internal class HotTub
         {
             public static void JetOn()

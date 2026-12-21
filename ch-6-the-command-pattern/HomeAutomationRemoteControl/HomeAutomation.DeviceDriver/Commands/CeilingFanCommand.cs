@@ -5,6 +5,7 @@ namespace HomeAutomation.DeviceDriver.Commands
     internal class CeilingFanCommand
     {
         #region inner classes
+        //Command pattern: Receiver class for the ceiling fan device.
         class CeilingFan
         {
             public static void High()
