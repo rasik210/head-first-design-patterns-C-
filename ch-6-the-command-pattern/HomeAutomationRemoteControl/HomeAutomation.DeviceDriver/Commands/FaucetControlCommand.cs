@@ -19,6 +19,8 @@ namespace HomeAutomation.DeviceDriver.Commands
             }
         }
         #endregion
+
+        #region APIs
         public void Execute(DeviceAction deviceAction)
         {
             if (deviceAction == DeviceAction.ON)
@@ -26,5 +28,8 @@ namespace HomeAutomation.DeviceDriver.Commands
             else
                 FaucetControl.CloseValve();
         }
+        #endregion
+
+        // TODO: undo operation
     }
 }
