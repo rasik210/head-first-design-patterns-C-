@@ -2,7 +2,7 @@
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
-    internal class CeilingLightCommand
+    internal class CeilingLightCommand : ICommand
     {
         enum CeilingLightState
         {

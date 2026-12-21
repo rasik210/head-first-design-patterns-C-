@@ -2,7 +2,7 @@
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
-    internal class GardenLightCommand
+    internal class GardenLightCommand : ICommand
     {
         #region inner classes
         //Command pattern: Receiver class for the garden light device.

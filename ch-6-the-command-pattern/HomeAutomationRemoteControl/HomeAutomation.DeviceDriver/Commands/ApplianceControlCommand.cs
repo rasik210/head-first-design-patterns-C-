@@ -2,7 +2,7 @@
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
-    internal class ApplianceControlCommand
+    internal class ApplianceControlCommand : ICommand
     {
         #region inner classes
         //Command pattern: Receiver class for the appliance control device.

@@ -2,7 +2,7 @@
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
-    internal class HotTubCommand
+    internal class HotTubCommand : ICommand
     {
         #region inner classes
         //Command pattern: Receiver class for the hot tub device.

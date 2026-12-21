@@ -2,7 +2,7 @@
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
-    internal class FaucetControlCommand
+    internal class FaucetControlCommand : ICommand
     {
         #region inner clases
         //Command pattern: Receiver class for the faucet control device.

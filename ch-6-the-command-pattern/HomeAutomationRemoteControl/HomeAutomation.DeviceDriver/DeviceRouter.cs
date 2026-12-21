@@ -9,13 +9,13 @@ namespace HomeAutomation.DeviceDriver
         #region member variables
 
         #region immutable members
-        readonly ApplianceControlCommand applianceControlCommand = new();
-        readonly CeilingFanCommand ceilingFanCommand = new();
-        readonly CeilingLightCommand ceilingLightCommand = new();
-        readonly FaucetControlCommand faucetControlCommand = new();
-        readonly GarageDoorCommand garageDoorCommand = new();
-        readonly GardenLightCommand gardenLightCommand = new();
-        readonly HotTubCommand hotTubCommand = new();
+        readonly ICommand applianceControlCommand = new ApplianceControlCommand();
+        readonly ICommand ceilingFanCommand = new CeilingFanCommand();
+        readonly ICommand ceilingLightCommand = new CeilingLightCommand();
+        readonly ICommand faucetControlCommand = new FaucetControlCommand();
+        readonly ICommand garageDoorCommand = new GarageDoorCommand();
+        readonly ICommand gardenLightCommand = new GardenLightCommand();
+        readonly ICommand hotTubCommand = new HotTubCommand();
         #endregion
 
         #endregion

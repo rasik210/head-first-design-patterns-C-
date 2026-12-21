@@ -2,7 +2,7 @@
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
-    internal class GarageDoorCommand
+    internal class GarageDoorCommand : ICommand
     {
         #region inner classes
         //Command pattern: Receiver class for the garage door device.

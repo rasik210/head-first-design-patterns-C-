@@ -2,7 +2,7 @@
 
 namespace HomeAutomation.DeviceDriver.Commands
 {
-    internal class CeilingFanCommand
+    internal class CeilingFanCommand : ICommand
     {
         #region inner classes
         //Command pattern: Receiver class for the ceiling fan device.
