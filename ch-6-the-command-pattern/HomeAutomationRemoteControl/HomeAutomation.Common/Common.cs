@@ -20,6 +20,7 @@
     public enum DeviceAction
     {
         ON,
-        OFF
+        OFF,
+        UNDO
     }
 }

@@ -18,19 +18,10 @@ namespace HomeAutomation.DeviceDriver
         readonly HotTubCommand hotTubCommand = new();
         #endregion
 
-        DeviceAction lastDeviceAction;
-        DeviceType lastDeviceType;
-        #endregion
-
-        #region class-level state
-        DeviceType LastDeviceType { get => lastDeviceType; set => lastDeviceType = value; }
-        DeviceAction LastDeviceAction { get => lastDeviceAction; set => lastDeviceAction = value; }
         #endregion
 
         public void RouteDeviceCommand(DeviceType deviceType, DeviceAction deviceAction)
         {
-            LastDeviceAction = deviceAction;
-            LastDeviceType = deviceType;
             switch (deviceType)
             {
                 case DeviceType.ApplianceControl:
@@ -55,14 +46,6 @@ namespace HomeAutomation.DeviceDriver
                     hotTubCommand.Execute(deviceAction);
                     break;
             }
-        }
-
-        public void UndoLastCommand()
-        {
-            if (LastDeviceAction == DeviceAction.ON)
-                RouteDeviceCommand(LastDeviceType, DeviceAction.OFF);
-            else
-                RouteDeviceCommand(LastDeviceType, DeviceAction.ON);
         }
     }
 }
