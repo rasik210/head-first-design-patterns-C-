@@ -29,7 +29,7 @@ namespace HomeAutomation.DeviceDriver.Commands
         }
         #endregion
 
-        public void SendCommand(DeviceAction deviceAction)
+        public void Execute(DeviceAction deviceAction)
         {
             if (deviceAction == DeviceAction.ON)
             {

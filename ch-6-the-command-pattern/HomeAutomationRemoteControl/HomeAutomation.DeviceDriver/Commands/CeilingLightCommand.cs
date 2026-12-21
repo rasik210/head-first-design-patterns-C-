@@ -31,7 +31,7 @@ namespace HomeAutomation.DeviceDriver.Commands
         #endregion
         //Default ceiling state when system starts
         CeilingLightState ceilingLightState = CeilingLightState.OFF;
-        public void SendCommand(DeviceAction deviceAction)
+        public void Execute(DeviceAction deviceAction)
         {
             /*CeilingLight does not have GetLightState()
                     as a result, we're maintaining it in DeviceOrchestrator itself */

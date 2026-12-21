@@ -33,25 +33,25 @@ namespace HomeAutomation.DeviceDriver
             switch (deviceType)
             {
                 case DeviceType.ApplianceControl:
-                    applianceControlCommand.SendCommand(deviceAction);
+                    applianceControlCommand.Execute(deviceAction);
                     break;
                 case DeviceType.CeilingFan:
-                    ceilingFanCommand.SendCommand(deviceAction);
+                    ceilingFanCommand.Execute(deviceAction);
                     break;
                 case DeviceType.CeilingLight:
-                    ceilingLightCommand.SendCommand(deviceAction);
+                    ceilingLightCommand.Execute(deviceAction);
                     break;
                 case DeviceType.FaucetControl:
-                    faucetControlCommand.SendCommand(deviceAction);
+                    faucetControlCommand.Execute(deviceAction);
                     break;
                 case DeviceType.GarageDoor:
-                    garageDoorCommand.SendCommand(deviceAction);
+                    garageDoorCommand.Execute(deviceAction);
                     break;
                 case DeviceType.GardenLight:
-                    gardenLightCommand.SendCommand(deviceAction);
+                    gardenLightCommand.Execute(deviceAction);
                     break;
                 case DeviceType.HotTub:
-                    hotTubCommand.SendCommand(deviceAction);
+                    hotTubCommand.Execute(deviceAction);
                     break;
             }
         }
