@@ -4,12 +4,14 @@ namespace HomeAutomation.DeviceDriver.Commands
 {
     internal class CeilingLightCommand : ICommand
     {
+        #region inner enums
         enum CeilingLightState
         {
             ON,
             DIM,
             OFF
         }
+        #endregion
 
         #region inner classes
         //Command pattern: Receiver class for the ceiling light device.
@@ -30,31 +32,67 @@ namespace HomeAutomation.DeviceDriver.Commands
             }
         }
         #endregion
-        //Default ceiling state when system starts
+
+        #region member variables
+
+        DeviceAction lastDeviceAction;
+        #endregion
+
+        #region class-level state
+        DeviceAction LastDeviceAction { get => lastDeviceAction; set => lastDeviceAction = value; }
+        //Default ceiling light state when system starts
         CeilingLightState ceilingLightState = CeilingLightState.OFF;
+        #endregion
+
+        #region APIs
         public void Execute(DeviceAction deviceAction)
         {
-            /*CeilingLight does not have GetLightState()
-                    as a result, we're maintaining it in DeviceOrchestrator itself */
+            if (deviceAction != DeviceAction.UNDO)
+                lastDeviceAction = deviceAction; // save last action state
+
             switch (deviceAction)
             {
                 case DeviceAction.ON:
-                    CeilingLight.On();
-                    ceilingLightState = CeilingLightState.ON;
+                    TurnOn();
                     break;
                 case DeviceAction.OFF:
-                    if (ceilingLightState == CeilingLightState.ON)
-                    {
-                        CeilingLight.Dim();
-                        ceilingLightState = CeilingLightState.DIM;
-                    }
-                    else
-                    {
-                        CeilingLight.Off();
-                        ceilingLightState = CeilingLightState.OFF;
-                    }
+                    TurnOff();
+                    break;
+                case DeviceAction.UNDO:
+                    Undo();
                     break;
             }
         }
+        #endregion
+
+        #region private methods
+        private void TurnOff()
+        {
+            if (ceilingLightState == CeilingLightState.ON)
+            {
+                CeilingLight.Dim();
+                ceilingLightState = CeilingLightState.DIM;
+            }
+            else
+            {
+                CeilingLight.Off();
+                ceilingLightState = CeilingLightState.OFF;
+            }
+        }
+
+        private void TurnOn()
+        {
+            CeilingLight.On();
+            ceilingLightState = CeilingLightState.ON;
+        }
+
+        private void Undo()
+        {
+            if (LastDeviceAction == DeviceAction.ON)
+                TurnOff();
+            else
+                TurnOn();
+        }
+        #endregion
     }
 }
