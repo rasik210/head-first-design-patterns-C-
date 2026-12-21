@@ -39,10 +39,10 @@ namespace HomeAutomation.DeviceDriver.Commands
             switch (deviceAction)
             {
                 case DeviceAction.ON:
-                    ApplianceControl.On();
+                    TurnOn();
                     break;
                 case DeviceAction.OFF:
-                    ApplianceControl.Off();
+                    TurnOff();
                     break;
                 case DeviceAction.UNDO:
                     Undo();
@@ -52,13 +52,22 @@ namespace HomeAutomation.DeviceDriver.Commands
         #endregion
 
         #region private methods
+        private static void TurnOff()
+        {
+            ApplianceControl.Off();
+        }
+
+        private static void TurnOn()
+        {
+            ApplianceControl.On();
+        }
 
         private void Undo()
         {
             if (LastDeviceAction == DeviceAction.ON)
-                ApplianceControl.Off();
+                TurnOff();
             else
-                ApplianceControl.On();
+                TurnOn();
         }
         #endregion
     }
