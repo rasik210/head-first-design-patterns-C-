@@ -3,6 +3,7 @@ using HomeAutomation.Common;
 
 namespace HomeAutomation.DeviceDriver
 {
+    //Command pattern: This class is playing invoker's role.
     public class DeviceRouter
     {
         #region member variables
