@@ -35,27 +35,67 @@ namespace HomeAutomation.DeviceDriver.Commands
         }
         #endregion
 
+        #region member variables
+
+        DeviceAction lastDeviceAction;
+        #endregion
+
+        #region class-level state
+        DeviceAction LastDeviceAction { get => lastDeviceAction; set => lastDeviceAction = value; }
+        #endregion
+
+        #region APIs
         public void Execute(DeviceAction deviceAction)
         {
-            if (deviceAction == DeviceAction.ON)
+            if (deviceAction != DeviceAction.UNDO)
+                lastDeviceAction = deviceAction; // save last action state
+
+            switch (deviceAction)
             {
-                CeilingFan.High();
-            }
-            else
-            {
-                switch (CeilingFan.GetSpeed())
-                {
-                    case CeilingFanSpeed.High:
-                        CeilingFan.Medium();
-                        break;
-                    case CeilingFanSpeed.Medium:
-                        CeilingFan.Low();
-                        break;
-                    case CeilingFanSpeed.Low:
-                        CeilingFan.Off();
-                        break;
-                }
+                case DeviceAction.ON:
+                    TurnOn();
+                    break;
+                case DeviceAction.OFF:
+                    TurnOff();
+                    break;
+                case DeviceAction.UNDO:
+                    Undo();
+                    break;
             }
         }
+
+
+        #endregion
+
+        #region private methods
+        private static void TurnOff()
+        {
+            switch (CeilingFan.GetSpeed())
+            {
+                case CeilingFanSpeed.High:
+                    CeilingFan.Medium();
+                    break;
+                case CeilingFanSpeed.Medium:
+                    CeilingFan.Low();
+                    break;
+                case CeilingFanSpeed.Low:
+                    CeilingFan.Off();
+                    break;
+            }
+        }
+
+        private static void TurnOn()
+        {
+            CeilingFan.High();
+        }
+
+        private void Undo()
+        {
+            if (LastDeviceAction == DeviceAction.ON)
+                TurnOff();
+            else
+                TurnOn();
+        }
+        #endregion
     }
 }
